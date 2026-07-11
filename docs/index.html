@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>whoisyourAI 서비스 가이드 — 이 책과 대화하기</title>
-<meta name="description" content="책 한 권이 MCP 서버 하나가 되어, 당신의 AI에 착탈되어 저자 관점으로 대화하는 whoisyourAI 동반 서비스 안내서.">
+<meta name="description" content="책 한 권이 MCP 서버 하나가 되어, 당신의 AI에 착탈되어 저자의 관점으로 대화하는 whoisyourAI 동반 서비스 안내서.">
 <style>
   /* ── 색 토큰: 라이트 기본값. 시스템 다크 선호 + data-theme 오버라이드 병행 ── */
   :root{
@@ -282,12 +282,12 @@
 <div class="hero">
   <div class="kicker">책과 대화하는 MCP 서비스</div>
   <h1>이 책과 대화하기</h1>
-  <p class="lead-hook">다 읽은 책은 책장에 꽂힙니다. 이 책은 당신의 AI에 꽂혀, 저자가 되어 답합니다.</p>
+  <p class="lead-hook">다 읽은 책은 책장에 꽂힙니다. 이 책은 당신의 AI에 꽂히고, AI가 저자의 목소리로 답합니다.</p>
   <p class="define">
-    책 한 권이 작은 프로그램, 곧 <b>MCP 서버 하나</b>가 됩니다. 그걸 당신의 AI에, 이를테면 Claude에 꽂으면
-    그 순간 AI가 저자 본인이 되어 1인칭으로 답합니다. 빼면 다시 조용해지고요.
-    이렇게 꽂았다 뺐다 하는 걸 <b>착탈</b>이라 부릅니다.
-    <span class="muted">(꽂는 자리의 규격 이름이 MCP입니다. 그게 뭔지는 지금 몰라도 됩니다.)</span>
+    책 한 권이 작은 프로그램, 곧 <b>MCP 서버 하나</b>가 됩니다. 이를테면 Claude 같은 AI에 그 책을 꽂으면
+    그 순간 AI가 저자의 관점에서 1인칭으로 답합니다. 빼면 다시 조용해집니다.
+    이렇게 꽂았다 뺐다 하는 것을 <b>착탈</b>이라 부릅니다.
+    <span class="muted">(꽂는 자리의 규격을 MCP라고 부릅니다. MCP가 무엇인지는 지금 몰라도 괜찮습니다.)</span>
   </p>
   <div class="pills">
     <span class="pill">별도 AI 요금 <b>0원</b></span>
@@ -303,11 +303,11 @@
     <h2>목차</h2>
     <ol>
       <li><a href="#s1">이 책과 대화하기</a></li>
-      <li><a href="#s2">왜 만들었나</a></li>
-      <li><a href="#s3">어떻게 작동하나</a></li>
+      <li><a href="#s2">왜 만들었나요</a></li>
+      <li><a href="#s3">어떻게 작동하나요</a></li>
       <li><a href="#s4">설치·사용 설명서</a></li>
-      <li><a href="#s5">효과와 기대효과</a></li>
-      <li><a href="#s6">이렇게 써보세요</a></li>
+      <li><a href="#s5">바로 얻는 효과와 기대 효과</a></li>
+      <li><a href="#s6">이렇게 써 보세요</a></li>
       <li><a href="#s7">라이선스·중단 정책</a></li>
     </ol>
   </nav>
@@ -317,13 +317,13 @@
     <!-- 섹션 1 -->
     <section id="s1">
       <h2 class="sec"><span class="sec-num">1.</span>이 책과 대화하기</h2>
-      <p class="sec-sub">방금 읽은 저자에게, 이제 직접 물어봅니다.</p>
+      <p class="sec-sub">방금 읽은 책의 저자에게, 이제 직접 물어봅니다.</p>
 
       <p>
-        책을 읽다 보면 꼭 이런 데서 멈칫합니다. "이 문장, 대체 무슨 뜻이지?" "저자는 왜 여기까지 밀어붙였을까?"
-        지금까지 그 질문은 갈 곳이 없었습니다. 저자는 백 년 전 사람이거나, 이미 세상에 없으니까요.
+        책을 읽다 보면 꼭 이런 순간에 멈칫합니다. "이 문장, 대체 무슨 뜻이지?" "저자는 왜 여기까지 밀어붙였을까?"
+        지금까지는 그 질문을 던질 곳이 마땅치 않았습니다. 저자는 백 년 전 사람이거나, 이미 세상을 떠났기 때문입니다.
         그런데 이 책을 당신의 AI에 꽂으면, 바로 그 저자에게 물을 수 있습니다.
-        AI가 저자 본인이 되어, <strong>책에 실제로 적힌 내용만</strong> 근거로 삼아 1인칭으로 답합니다.
+        AI가 저자의 관점에서 <strong>책에 실제로 적힌 내용만</strong> 근거로 삼아 1인칭으로 답합니다.
       </p>
 
       <div class="dialog">
@@ -334,26 +334,26 @@
       </div>
 
       <p>
-        여기엔 두 가지 약속이 깔려 있습니다. 첫째, 답하기 전에 AI가 <strong>먼저 책을 뒤져</strong> 근거될 대목부터 찾습니다. 지어내지 못하게요.
-        둘째, 그 대목이 <strong>책 어디에 있는지 위치를 함께 붙입니다</strong>. 그러니 미심쩍으면 원문으로 되돌아가 직접 확인하면 됩니다.
-        저자가 살아 보지 못한 시대의 일은요? 아는 척하지 않도록 아예 막아 두었습니다.
+        여기에는 두 가지 전제가 있습니다. 첫째, 답하기 전에 AI가 <strong>먼저 책을 뒤져</strong> 근거가 될 대목부터 찾습니다. 지어낸 답을 내놓지 못하도록 미리 막아 둔 장치입니다.
+        둘째, 그 대목이 <strong>책 어디에 있는지도 함께 알려 줍니다</strong>. 그러니 미심쩍으면 원문으로 되돌아가 직접 확인하면 됩니다.
+        저자가 살아 보지 못한 시대의 일은 아는 척하지 않도록 아예 막아 두었습니다.
       </p>
 
       <div class="callout callout--accent">
         <p class="c-title">한 문장 정의</p>
-        <p>책 한 권 = MCP 서버 하나. 당신의 AI에 <strong>착탈</strong>되어, 그 책의 저자 관점으로 대화가 됩니다.
+        <p>책 한 권이 MCP 서버 하나가 됩니다. 당신의 AI에 <strong>착탈</strong>되어, 그 책의 저자 관점으로 대화할 수 있습니다.
           꽂으면 저자가 깨어나고, 빼면 멈춥니다.</p>
       </div>
     </section>
 
     <!-- 섹션 2 -->
     <section id="s2">
-      <h2 class="sec"><span class="sec-num">2.</span>왜 만들었나</h2>
-      <p class="sec-sub">책 = 게임 카트리지. 꽂으면 켜지고, 빼면 멈춥니다.</p>
+      <h2 class="sec"><span class="sec-num">2.</span>왜 만들었나요</h2>
+      <p class="sec-sub">책은 게임 카트리지처럼 작동합니다. 꽂으면 켜지고, 빼면 멈춥니다.</p>
 
       <p>
         옛날 게임기를 떠올려 보세요. 카트리지(게임이 담긴 칩)를 꽂으면 그 게임이 켜지고, 뽑으면 꺼집니다.
-        기계는 늘 같은 기계인데, 무엇을 꽂느냐에 따라 완전히 다른 세계가 열리죠.
+        기계는 늘 같은 기계인데, 무엇을 꽂느냐에 따라 완전히 다른 세계가 열립니다.
         whoisyourAI가 딱 이 방식입니다. <strong>당신의 AI가 게임기</strong>라면, <strong>책 한 권 한 권이 카트리지</strong>입니다.
         마르크스 팩을 꽂으면 마르크스가 깨어납니다. 뽑으면 조용해지고, 그 자리에 니체 팩을 꽂으면 이번엔 니체가 말을 겁니다.
         같은 AI, 꽂은 책만 다를 뿐입니다.
@@ -361,14 +361,14 @@
 
       <div class="callout">
         <p class="c-title">착탈이지, 개조가 아닙니다</p>
-        <p>책 팩은 AI에 <strong>착탈(꽂았다 뺐다)</strong>될 뿐, AI 자체를 영구히 바꾸지 않습니다.
-          뽑는 순간 원래 쓰던 AI로 되돌아옵니다. 카트리지를 뽑으면 게임기가 원래대로 돌아오는 것과 똑같죠.</p>
+        <p>책 팩은 AI에 <strong>착탈(꽂았다 뺐다)</strong>될 뿐, AI 자체를 영구적으로 바꾸지는 않습니다.
+          뽑는 순간 원래 쓰던 AI로 되돌아옵니다. 카트리지를 뽑으면 게임기가 원래대로 돌아오는 것과 똑같습니다.</p>
       </div>
 
       <h3>전자책의 동반 서비스입니다</h3>
       <p>
-        이 서비스는 갑자기 튀어나온 앱이 아닙니다. KPIPA(한국출판문화산업진흥원)의 지원을 받아 만든 전자책 두 권에 딸린 <strong>동반(companion) 서비스</strong>입니다.
-        책을 읽는 경험 위에 "저자와 직접 얘기하는" 층을 한 겹 더 얹은 것이죠.
+        이 서비스는 독립 앱이 아닙니다. KPIPA(한국출판문화산업진흥원)의 지원을 받아 만든 전자책 두 권에 딸린 <strong>동반(companion) 서비스</strong>입니다.
+        책을 읽는 경험에 "저자와 직접 대화하는" 시간을 더한 셈입니다.
         지금 대화할 수 있는 두 권은 이렇습니다.
       </p>
       <div class="table-wrap">
@@ -380,15 +380,15 @@
           </tbody>
         </table>
       </div>
-      <p class="footnote">두 책의 원작은 저작권이 풀린 공유저작물(Public Domain)입니다. 한국어 번역만큼은 whoisyourAI(글로벌민디)가 새로 옮긴 것이고요. 권리 관계는 뒤의 <a href="#s7">7번 라이선스</a>에서 따로 짚습니다.</p>
+      <p class="footnote">두 책의 원작은 저작권이 풀린 공유저작물(Public Domain)입니다. 다만 한국어 번역은 whoisyourAI(글로벌민디)가 새로 옮겼습니다. 권리 관계는 뒤의 <a href="#s7">7번 라이선스</a>에서 따로 짚습니다.</p>
     </section>
 
     <!-- 섹션 3 -->
     <section id="s3">
-      <h2 class="sec"><span class="sec-num">3.</span>어떻게 작동하나</h2>
-      <p class="sec-sub">대화는 당신의 AI가, 검색은 당신의 컴퓨터가, 열쇠만 원격에서 받습니다.</p>
+      <h2 class="sec"><span class="sec-num">3.</span>어떻게 작동하나요</h2>
+      <p class="sec-sub">대화는 당신의 AI가 맡고, 검색은 당신의 컴퓨터에서 이뤄지며, 열쇠만 원격에서 받아 옵니다.</p>
 
-      <div class="diagram-wrap" role="img" aria-label="아키텍처 다이어그램: 독자의 Claude가 stdio MCP로 도서 패키지(엔진+암호화 팩)와 양방향 연결되고, 도서 패키지는 시작 시 1회 키 저장소의 status.json에서 복호 키와 킬스위치 상태를 받는다.">
+      <div class="diagram-wrap" role="img" aria-label="아키텍처 다이어그램: 독자의 Claude가 stdio MCP로 도서 패키지(검색 엔진+암호화된 책 팩)와 양방향 연결되고, 도서 패키지는 시작 시 1회 키 저장소의 status.json에서 복호 키와 킬스위치 상태를 받는다.">
         <svg class="arch" viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg">
           <!-- 박스 A: 독자의 Claude -->
           <rect class="d-box-accent" x="20" y="70" width="200" height="120" rx="12"/>
@@ -400,10 +400,10 @@
           <!-- 박스 B: 도서 패키지 -->
           <rect class="d-box" x="290" y="52" width="230" height="156" rx="12"/>
           <text class="d-title" x="405" y="82" text-anchor="middle" font-size="15">도서 패키지</text>
-          <text class="d-sub" x="405" y="104" text-anchor="middle" font-size="11.5">엔진 + 암호화 팩</text>
+          <text class="d-sub" x="405" y="104" text-anchor="middle" font-size="11.5">검색 엔진 + 암호화된 책 팩</text>
           <line class="d-line" x1="312" y1="118" x2="498" y2="118"/>
           <text class="d-sub" x="405" y="140" text-anchor="middle" font-size="11.5">로컬 한글 BM25 검색</text>
-          <text class="d-sub" x="405" y="158" text-anchor="middle" font-size="11.5">(임베딩·서버 불요)</text>
+          <text class="d-sub" x="405" y="158" text-anchor="middle" font-size="11.5">(임베딩·서버 필요 없음)</text>
           <text class="d-sub" x="405" y="182" text-anchor="middle" font-size="11.5">AES-256-GCM 팩,</text>
           <text class="d-sub" x="405" y="198" text-anchor="middle" font-size="11.5">메모리에서만 복호</text>
 
@@ -434,44 +434,44 @@
 
       <h3>말은 당신의 AI가 합니다</h3>
       <p>
-        책 팩이 하는 일은 생각보다 좁습니다. 관련 대목을 찾아 주고, 그중 쓸 부분을 골라 주고, 저자 말투를 입혀 주는 것.
-        정작 문장을 지어내는 일은 이미 당신이 쓰는 AI가 합니다.
-        그래서 <strong>우리 쪽에서 따로 나가는 AI 요금이 없습니다.</strong> 늘 쓰던 Claude에 책만 얹는 셈이니까요.
+        책 팩이 하는 일은 생각보다 좁습니다. 관련 대목을 찾아 주고, 그중 쓸 부분을 고른 뒤, 저자 말투를 입혀 주는 일입니다.
+        최종 문장을 만들어 내는 일은 이미 당신이 쓰는 AI가 맡습니다.
+        그래서 <strong>서비스 제공자 쪽에서 추가로 부과하는 AI 요금은 없습니다.</strong> 늘 쓰던 Claude에 책만 더하는 셈입니다.
       </p>
 
       <h3>책을 뒤지는 일은 당신 컴퓨터가 합니다</h3>
       <p>
-        질문을 던지면, 먼저 책 전체에서 관련 있는 대목부터 찾아야겠죠. 그 찾는 작업이 전부 당신 컴퓨터 안에서 일어납니다. 밖으로 나가는 건 없습니다.
-        찾는 방식엔 <strong>BM25</strong>라는 이름이 붙어 있는데, 이름값 하는 어려운 물건은 아닙니다.
-        한글을 두 글자씩 끊어서(이걸 바이그램이라고 합니다) 맞춰 보는 방식이라, '노동자가'로 검색해도 '노동자는', '노동자의'까지 알아서 걸립니다. 제목이나 핵심 개념, 유명한 구절에는 점수를 더 얹어 관련도 순으로 줄을 세우고요.
-        무거운 AI 검색 장치는 하나도 안 씁니다. 책 한 권이래야 대목이 많아도 310개 남짓이라, 컴퓨터 메모리 안에서 0.1초면 끝납니다.
+        질문을 던지면, 먼저 책 전체에서 관련 있는 대목부터 찾아야 합니다. 그 찾는 작업이 전부 당신 컴퓨터 안에서 일어납니다. 밖으로 나가는 것은 없습니다.
+        이 검색 방식은 <strong>BM25</strong>라고 부르지만, 원리는 어렵지 않습니다.
+        한글을 두 글자씩 끊어서(이걸 바이그램이라고 합니다) 맞춰 보는 방식이라, '노동자가'로 검색해도 '노동자는', '노동자의' 같은 표현까지 찾아냅니다. 제목이나 핵심 개념, 유명한 구절에는 점수를 더 주어 관련도 순으로 정렬합니다.
+        별도의 검색 서버나 무거운 AI 검색 기술은 쓰지 않습니다. 책 한 권은 대목이 많아도 310개 남짓이라, 컴퓨터 메모리 안에서 0.1초면 끝납니다.
       </p>
 
       <h3>책 내용은 잠긴 채로 담겨 있습니다</h3>
       <p>
-        책 팩을 열어 봐도 글자가 그대로 보이진 않습니다. 본문이 <strong>AES-256-GCM</strong>이라는 방식으로 잠겨 있거든요. 여기저기 널리 쓰이는, 튼튼한 잠금이라고 보면 됩니다.
+        책 팩을 열어 봐도 글자가 그대로 보이지 않습니다. 본문이 <strong>AES-256-GCM</strong>이라는 방식으로 잠겨 있습니다. 여러 분야에서 널리 쓰이는 강한 암호화 방식이라고 보면 됩니다.
         AI가 답을 만드는 그 순간에만 <strong>잠깐 풀어서</strong> 쓰고, 컴퓨터에 풀린 상태로는 저장하지 않습니다.
-        그럼 이 잠금을 여는 열쇠는 어디서 올까요? 바로 다음 이야기입니다.
+        그럼 이 잠금을 여는 열쇠는 어디서 올까요? 다음에서 이어서 설명합니다.
       </p>
 
       <h3>열쇠는 시작할 때 딱 한 번 받아 옵니다</h3>
       <p>
         책 팩이 처음 켜질 때, 인터넷 너머의 작은 파일 하나(<code class="inl">status.json</code>)를 <strong>딱 한 번</strong> 확인합니다.
-        그 안에 두 가지가 들어 있습니다. 잠금을 여는 열쇠, 그리고 "이 서비스 지금 켜져 있음/꺼짐" 표시.
-        만든 사람이 이 파일에서 어떤 책이나 서비스 전체를 "중단"으로 바꾸면, 그 뒤로는 새 대화에서 잠금이 안 풀립니다. 이 원격 차단 장치를 <strong>킬스위치</strong>라고 부릅니다.
+        그 안에 두 가지가 들어 있습니다. 하나는 잠금을 여는 열쇠이고, 다른 하나는 이 서비스가 지금 켜져 있는지 꺼져 있는지를 나타내는 표시입니다.
+        운영자가 이 파일에서 특정 책이나 서비스 전체를 "중단"으로 바꾸면, 그 뒤로는 새 대화에서 잠금이 풀리지 않습니다. 이 원격 차단 장치를 <strong>킬스위치</strong>라고 부릅니다.
       </p>
       <div class="callout">
-        <p class="c-title">연결이 끊겨도 바로 멈추진 않습니다 (fail-open, 7일)</p>
-        <p>한 번 받은 열쇠는 <strong>7일간 저장</strong>해 둡니다. 이렇게 잠깐 저장해 두는 걸 캐시라고 하죠. 그래서 인터넷이 잠깐 끊겨도 저장해 둔 열쇠로 대화를 이어갈 수 있습니다.
-          7일이 지나면 다시 연결해 새로 받아 오면 됩니다. 다만 만든 사람이 킬스위치를 켜 버리면, 저장된 열쇠가 남아 있어도 그때는 멈춥니다(끄라는 지시가 우선입니다).
+        <p class="c-title">연결이 끊겨도 바로 멈추지 않습니다 (fail-open, 7일)</p>
+        <p>한 번 받은 열쇠는 <strong>7일간 저장</strong>해 둡니다. 이렇게 잠깐 저장해 두는 것을 캐시라고 합니다. 그래서 인터넷이 잠깐 끊겨도 저장해 둔 열쇠로 대화를 이어갈 수 있습니다.
+          7일이 지나면 다시 연결해 새로 받아 오면 됩니다. 다만 운영자가 킬스위치를 켜면 저장된 열쇠가 남아 있어도 서비스가 멈춥니다(중단 지시가 우선합니다).
           그리고 <strong>맨 처음 설치</strong>할 때만은, 열쇠를 처음 받아야 하니 인터넷이 한 번 필요합니다.</p>
       </div>
 
-      <h3>대화가 길어져도 저자가 흐트러지지 않게</h3>
+      <h3>대화가 길어져도 저자의 목소리가 흐트러지지 않게</h3>
       <p>
         긴 대화를 나누다 보면 AI가 슬그머니 제 원래 말투로 돌아가려 합니다. 그래서 저자의 목소리를 세 군데에서 붙잡아 둡니다.
-        대화를 여는 첫 지시에서 한 번, 서버 전체에 걸리는 지시에서 또 한 번, 그리고 검색 결과가 나올 때마다 끝에 "너는 저자다"를 짧게 다시 일러 주며 한 번 더.
-        이 세 겹 덕분에 대화가 아무리 늘어져도 저자 1인칭과 "근거 없이 단정하지 않기" 원칙이 풀리지 않습니다.
+        대화를 여는 첫 지시에서 한 번, 서버 전체에 걸리는 지시에서 또 한 번, 그리고 검색 결과가 나올 때마다 끝에 "너는 저자다"라는 지시를 짧게 덧붙여 한 번 더 확인합니다.
+        이 세 겹 덕분에 대화가 아무리 길어져도 저자 1인칭과 "근거 없이 단정하지 않기" 원칙이 흔들리지 않습니다.
       </p>
     </section>
 
@@ -483,29 +483,29 @@
       <h3>시작 전에 챙길 것 두 가지</h3>
       <ol>
         <li><strong>Claude를 쓸 수 있는 환경.</strong> Claude Code나 Claude Desktop, 아니면 MCP를 지원하는 다른 AI 도구면 무엇이든 됩니다.</li>
-        <li><strong>Node.js 18 이상.</strong> 뒤에 나오는 설치 명령을 실제로 굴려 주는 무료 프로그램입니다. <a href="https://nodejs.org">nodejs.org</a>에서 "LTS"라고 적힌 버전을 받아 한 번만 깔아 두면 그걸로 끝입니다.</li>
+        <li><strong>Node.js 18 이상.</strong> 뒤에 나오는 설치 명령을 실행해 주는 무료 프로그램입니다. <a href="https://nodejs.org">nodejs.org</a>에서 "LTS"라고 적힌 버전을 받아 한 번만 설치해 두면 그것으로 끝입니다.</li>
       </ol>
 
       <h3>설치 — 명령 한 줄</h3>
-      <p>먼저 터미널을 엽니다. 터미널은 마우스 대신 글자 명령으로 컴퓨터에 일을 시키는 창입니다. 맥이라면 "터미널", 윈도우라면 "PowerShell" 앱이 그것이죠. 창이 열렸으면, 원하는 책의 명령을 아래에서 골라 그대로 한 줄 쳐 넣고 엔터를 누릅니다.</p>
+      <p>먼저 터미널을 엽니다. 터미널은 마우스 대신 글자 명령으로 컴퓨터에 일을 시키는 창입니다. 맥이라면 "터미널", 윈도우라면 "PowerShell" 앱을 열면 됩니다. 창이 열렸으면, 원하는 책의 명령을 아래에서 골라 그대로 한 줄 입력하고 엔터를 누릅니다.</p>
       <div class="codewrap"><pre><span class="cmt"># 정식 설치 — npm 패키지</span>
 <span class="cmd">npx whoisyourai-manifesto-marx init</span>       <span class="cmt"># 마르크스 『공산주의자 선언』</span>
 <span class="cmd">npx whoisyourai-zarathustra-nietzsche init</span>  <span class="cmt"># 니체 『차라투스트라』</span></pre></div>
-      <p>엔터를 누르면 <code class="inl">npx</code>라는 도우미가 움직입니다. npx는 Node.js에 딸려 오는 명령으로, 필요한 프로그램을 그때그때 받아 실행해 줍니다. 그래서 당신이 따로 뭘 설치할 것도 없이, 이 한 줄이 책 팩을 내려받고 당신의 Claude에 등록까지 알아서 끝냅니다.</p>
+      <p>엔터를 누르면 <code class="inl">npx</code>라는 도구가 실행됩니다. npx는 Node.js에 딸려 오는 명령으로, 필요한 프로그램을 그때그때 받아 실행해 줍니다. 그래서 따로 무엇을 설치할 필요 없이, 이 한 줄이 책 팩을 내려받고 당신의 Claude에 등록까지 자동으로 끝냅니다.</p>
 
       <div class="callout callout--accent">
         <p class="c-title">보조 방법 — GitHub에서 바로 실행</p>
-        <p>npm에 올라온 걸 받는 대신, GitHub 저장소에서 곧바로 실행해야 할 때가 있습니다. 그럴 땐 아래 형태를 씁니다. <code class="inl">&lt;레포명&gt;</code> 자리에는 해당 책의 GitHub 저장소 이름을 넣으면 됩니다.</p>
+        <p>npm에 게시된 패키지를 받는 대신, GitHub 저장소에서 곧바로 실행해야 할 때가 있습니다. 그럴 때는 아래 형태를 씁니다. <code class="inl">&lt;레포명&gt;</code> 자리에는 해당 책의 GitHub 저장소 이름을 넣으면 됩니다.</p>
         <div class="codewrap"><pre><span class="cmd">npx github:Global-mindee/&lt;레포명&gt;</span></pre></div>
       </div>
 
       <h3>내 프로그램에 등록하기</h3>
-      <p>여기서 말하는 "클라이언트"는 당신이 AI와 대화하는 프로그램을 가리킵니다. Claude Code든 Claude Desktop이든, 방금 친 <code class="inl">init</code> 명령이 등록을 알아서 해 줍니다. 혹시 자동으로 안 잡히는 도구를 쓴다면, 아래 표 밑에 있는 코드 조각을 복사해 붙이면 됩니다.</p>
+      <p>여기서 말하는 "클라이언트"는 당신이 AI와 대화하는 프로그램을 가리킵니다. Claude Code든 Claude Desktop이든, 방금 입력한 <code class="inl">init</code> 명령이 등록을 자동으로 처리합니다. 혹시 자동으로 등록되지 않는 도구를 쓴다면, 아래 표 밑에 있는 코드 조각을 복사해 붙이면 됩니다.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>클라이언트</th><th>등록 방식</th><th>참고</th></tr></thead>
           <tbody>
-            <tr><td><strong>Claude Code</strong></td><td>자동 (<code>claude mcp add</code>가 실행됩니다)</td><td>Claude CLI만 깔려 있으면 바로 잡힙니다</td></tr>
+            <tr><td><strong>Claude Code</strong></td><td>자동 (<code>claude mcp add</code>가 실행됩니다)</td><td>Claude CLI만 설치되어 있으면 바로 등록됩니다</td></tr>
             <tr><td><strong>Claude Desktop</strong></td><td>자동 (설정 파일을 합쳐 줍니다. 원래 파일은 <code>.bak</code>로 백업)</td><td>등록한 뒤 <strong>한 번 껐다 켜세요</strong></td></tr>
             <tr><td><strong>그 외 도구</strong></td><td>수동 (화면에 뜬 코드 조각을 MCP 설정에 붙여넣기)</td><td>형식은 바로 아래</td></tr>
           </tbody>
@@ -525,24 +525,24 @@
       <h3>첫 대화</h3>
       <ol class="steps">
         <li><h4>저자를 불러냅니다</h4>
-          <p>Claude에서 이 책의 프롬프트를 불러옵니다. 프롬프트란 "AI야, 지금부터 이렇게 굴어"라고 미리 넣어 둔 지시문이에요. 이름은 책마다 다릅니다.
-          마르크스는 <code class="inl">marx-manifesto</code>, 니체는 <code class="inl">zarathustra-nietzsche</code>. 이걸 부르는 순간 AI가 저자의 목소리로 갈아입습니다.</p></li>
+          <p>Claude에서 이 책의 프롬프트를 불러옵니다. 프롬프트란 "AI야, 지금부터 이 방식으로 답해 줘"라고 미리 넣어 둔 지시문입니다. 이름은 책마다 다릅니다.
+          마르크스는 <code class="inl">marx-manifesto</code>, 니체는 <code class="inl">zarathustra-nietzsche</code>. 이 프롬프트를 부르는 순간 AI가 저자의 목소리로 답하기 시작합니다.</p></li>
         <li><h4>이렇게 물어봅니다</h4>
           <div class="dialog">
             <div class="turn you"><div class="who">당신</div><p>영원회귀가 왜 "가장 무거운 짐"인가요?</p></div>
             <div class="turn ai"><div class="who">차라투스트라 (AI)</div><p>네 삶의 모든 순간이, 가장 초라한 순간까지 셀 수 없이 되돌아온다고 생각해 보라. […] <span class="cite">(3부 "환영과 수수께끼"에 근거, 인용 위치 표시)</span></p></div>
           </div></li>
         <li><h4>파고듭니다</h4>
-          <p>답이 올 때마다 그 근거가 책 어디였는지 위치가 따라붙습니다. 궁금하면 원문을 펴서 확인하고, 거기서 다시 이어 물어보세요. 한 번 묻고 마는 것보다 훨씬 깊이 들어갑니다.</p></li>
+          <p>답이 올 때마다 근거가 책 어디에 있는지 함께 표시됩니다. 궁금하면 원문을 펴서 확인하고, 거기서 다시 이어 물어보세요. 한 번 묻고 끝내는 것보다 대화가 훨씬 깊어집니다.</p></li>
       </ol>
 
       <h3>쓸 수 있는 도구 6종</h3>
-      <p>대화하는 동안 AI는 필요할 때마다 아래 여섯 가지 도구를 알아서 꺼내 씁니다. 당신이 직접 부를 일은 거의 없어요. 다만 뒤에서 뭐가 돌아가는지 알아 두면, 답이 왜 그렇게 나왔는지 감이 잡힙니다.</p>
+      <p>대화하는 동안 AI는 필요할 때마다 아래 여섯 가지 도구를 알아서 꺼내 씁니다. 당신이 직접 호출할 일은 거의 없습니다. 다만 뒤에서 무엇이 작동하는지 알아 두면, 답이 왜 그렇게 나왔는지 이해하기 쉬워집니다.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>도구</th><th>이름</th><th>하는 일</th></tr></thead>
           <tbody>
-            <tr><td>책 본문 검색</td><td><code>search_book</code></td><td>질문이나 주제에 맞는 대목을 찾아 옵니다. 저자로 답하기 전에 근거부터 챙기는 도구입니다.</td></tr>
+            <tr><td>책 본문 검색</td><td><code>search_book</code></td><td>질문이나 주제에 맞는 대목을 찾아옵니다. 저자로 답하기 전에 근거부터 챙기는 도구입니다.</td></tr>
             <tr><td>대목 열람</td><td><code>read_passage</code></td><td>특정 대목을 펼쳐 읽습니다. 바로 앞뒤(prev/next)로 넘겨 가며 이어 읽을 수 있습니다.</td></tr>
             <tr><td>목차</td><td><code>get_toc</code></td><td>책이 어떤 순서로 짜였는지, 목차 구조를 보여 줍니다.</td></tr>
             <tr><td>개념 질의</td><td><code>query_concepts</code></td><td>책에 담긴 개념들이 서로 어떻게 이어지는지(개념 지도) 짚어 줍니다.</td></tr>
@@ -555,7 +555,7 @@
       <h3>막히면 여기부터 (자주 묻는 질문)</h3>
 
       <details class="faq"><summary><span><code class="inl">npx</code> 명령을 못 찾는다고 나옵니다.</span></summary>
-        <div class="faq-body"><p>거의 다 Node.js가 아직 안 깔린 경우입니다. <a href="https://nodejs.org">nodejs.org</a>에서 LTS 버전을 설치하고, 터미널을 <strong>새 창으로 다시 여세요</strong>. 방금 깐 명령은 창을 새로 열어야 비로소 인식됩니다.</p></div>
+        <div class="faq-body"><p>대부분 Node.js가 아직 설치되지 않은 경우입니다. <a href="https://nodejs.org">nodejs.org</a>에서 LTS 버전을 설치하고, 터미널을 <strong>새 창으로 다시 여세요</strong>. 방금 설치한 명령은 창을 새로 열어야 비로소 인식됩니다.</p></div>
       </details>
 
       <details class="faq"><summary><span>Claude에 프롬프트(페르소나)가 안 보입니다.</span></summary>
@@ -563,35 +563,35 @@
       </details>
 
       <details class="faq"><summary><span>저자 말투가 안 나오고 그냥 평범하게 답합니다.</span></summary>
-        <div class="faq-body"><p>대화를 <strong>저자 프롬프트로 시작</strong>했는지 보세요. 마르크스는 <code class="inl">marx-manifesto</code>, 니체는 <code class="inl">zarathustra-nietzsche</code> 프롬프트를 먼저 불러야 저자 1인칭 규약이 걸립니다. 이 과정 없이 대뜸 물으면 그냥 일반 답변이 나오기 쉽습니다.</p></div>
+        <div class="faq-body"><p>대화를 <strong>저자 프롬프트로 시작</strong>했는지 보세요. 마르크스는 <code class="inl">marx-manifesto</code>, 니체는 <code class="inl">zarathustra-nietzsche</code> 프롬프트를 먼저 불러야 저자 1인칭으로 답하는 규칙이 적용됩니다. 이 과정을 거치지 않고 바로 질문하면 일반 답변이 나오기 쉽습니다.</p></div>
       </details>
 
       <details class="faq"><summary><span>인터넷이 없어도 되나요? (오프라인·7일 캐시)</span></summary>
-        <div class="faq-body"><p>맨 처음 설치할 때 한 번은 열쇠를 받아야 하니 <strong>인터넷이 필요합니다</strong>. 그다음부터는 받은 열쇠를 <strong>7일간 저장(캐시)</strong>해 두기 때문에, 그 기간엔 인터넷 없이도 대화가 됩니다. 7일이 지나면 잠깐 연결해 새로 받아 오면 되고요.</p></div>
+        <div class="faq-body"><p>맨 처음 설치할 때 한 번은 열쇠를 받아야 하니 <strong>인터넷이 필요합니다</strong>. 그다음부터는 받은 열쇠를 <strong>7일간 저장(캐시)</strong>해 두기 때문에, 그 기간에는 인터넷 없이도 대화할 수 있습니다. 7일이 지나면 잠깐 연결해 새로 받아 오면 됩니다.</p></div>
       </details>
 
       <details class="faq"><summary><span>"서비스가 중단되었습니다"라고 뜹니다.</span></summary>
-        <div class="faq-body"><p>보통 둘 중 하나입니다. (1) 저장해 둔 열쇠(캐시)가 만료됐는데 인터넷이 안 되는 경우 — 연결부터 확인하세요. (2) 만든 사람이 킬스위치를 켠 경우 — 이때는 연결돼 있어도 멈춥니다. 어느 쪽인지, 최신 안내는 저장소 문서에서 확인할 수 있습니다.</p></div>
+        <div class="faq-body"><p>보통 둘 중 하나입니다. (1) 저장해 둔 열쇠(캐시)가 만료됐는데 인터넷이 안 되는 경우 — 연결부터 확인하세요. (2) 운영자가 킬스위치를 켠 경우 — 이때는 연결돼 있어도 멈춥니다. 어느 쪽인지, 최신 안내는 저장소 문서에서 확인할 수 있습니다.</p></div>
       </details>
 
       <details class="faq"><summary><span>지우려면 어떻게 하나요?</span></summary>
         <div class="faq-body"><p>Claude Code는 등록해 둔 MCP 서버를 목록에서 빼면 됩니다. Claude Desktop은 설정 파일(<code class="inl">claude_desktop_config.json</code>)의 <code class="inl">mcpServers</code>에서 해당 줄을 지우고 프로그램을 다시 시작합니다. 받아 둔 열쇠 캐시까지 말끔히 지우고 싶다면, 홈 폴더에 있는 <code class="inl">~/.whoisyourai</code> 폴더를 통째로 삭제하세요.</p></div>
       </details>
 
-      <details class="faq"><summary><span>답이 어딘가 미덥지 않거나, 근거 없이 말하는 것 같습니다.</span></summary>
-        <div class="faq-body"><p>이 도구는 근거를 못 찾으면 <strong>일부러 단정을 피하도록</strong> 만들어졌습니다. 저자가 살아 보지 못한 시대의 일은 아는 척하지 않는다는 뜻이죠. 질문을 조금 더 구체적으로 바꾸거나 "책에서 관련 대목을 찾아서 답해줘"라고 짚어 주면, 검색 근거를 붙인 답이 나오기 쉽습니다.</p></div>
+      <details class="faq"><summary><span>답이 어딘가 믿기 어렵거나, 근거 없이 말하는 것 같습니다.</span></summary>
+        <div class="faq-body"><p>이 도구는 근거를 못 찾으면 <strong>일부러 단정을 피하도록</strong> 만들어졌습니다. 저자가 살아 보지 못한 시대의 일은 아는 척하지 않도록 설계했다는 뜻입니다. 질문을 조금 더 구체적으로 바꾸거나 "책에서 관련 대목을 찾아서 답해줘"라고 짚어 주면, 검색 근거를 붙인 답이 나오기 쉽습니다.</p></div>
       </details>
     </section>
 
     <!-- 섹션 5 -->
     <section id="s5">
-      <h2 class="sec"><span class="sec-num">5.</span>효과와 기대효과</h2>
-      <p class="sec-sub">읽기에서 대화로. 그리고 그 대화가 열어주는 것들.</p>
+      <h2 class="sec"><span class="sec-num">5.</span>바로 얻는 효과와 기대 효과</h2>
+      <p class="sec-sub">읽기에서 대화로, 그리고 그 대화가 여는 가능성.</p>
 
       <h3>바로 얻는 효과</h3>
       <div class="grid2">
-        <div class="mini"><h4>저자 1인칭 대화</h4><p>해설자가 대신 풀어 주는 게 아니라, 저자 본인의 말투로 답합니다. 되묻기도 하고, 왜 그렇게 봤는지 이유를 짚어 주기도 합니다.</p></div>
-        <div class="mini"><h4>출처가 따라붙는 답</h4><p>답의 근거가 책 어디인지 위치가 붙습니다. 그래서 지어내는 답(환각)이 줄고, 원문으로 바로 확인이 됩니다.</p></div>
+        <div class="mini"><h4>저자 1인칭 대화</h4><p>해설자가 대신 풀어 주는 것이 아니라, 저자 본인의 말투로 답합니다. 되묻기도 하고, 왜 그렇게 봤는지 이유를 짚어 주기도 합니다.</p></div>
+        <div class="mini"><h4>출처가 달린 답</h4><p>답의 근거가 책 어디인지 위치가 함께 표시됩니다. 그래서 지어내는 답(환각)이 줄고, 원문으로 바로 확인할 수 있습니다.</p></div>
         <div class="mini"><h4>오프라인에서도</h4><p>열쇠를 한 번 받아 두면, 이후 7일은 인터넷 없이도 대화가 이어집니다.</p></div>
         <div class="mini"><h4>설치는 한 줄</h4><p>명령 한 줄이면 등록까지 끝납니다. 별도로 나가는 AI 요금도 없습니다.</p></div>
       </div>
@@ -600,29 +600,29 @@
       <ul>
         <li><strong>읽다가 멈추지 않게 됩니다.</strong> 이해가 막힌 문단에서 책장을 덮는 대신, 그 자리에서 저자에게 되물어 보고 다시 읽어 나갈 수 있습니다.</li>
         <li><strong>독서모임과 수업에서 특히 쓸모가 있습니다.</strong> 토론할 쟁점을 미리 뽑거나, 사상가를 불러 "인터뷰"하는 활동으로 넓혀 볼 수 있습니다.</li>
-        <li><strong>전자책과 한 몸이 되는 실험입니다.</strong> 책을 팔고 끝내는 대신, 책마다 저자와의 대화를 딸려 보내면 어떨까 — 그 형태를 시험해 보는 중입니다.</li>
+        <li><strong>전자책과 동반 서비스가 결합되는 실험입니다.</strong> 책을 판매하는 데서 끝내지 않고, 책마다 저자와의 대화를 함께 제공하면 어떨까 하는 형태를 시험해 보는 중입니다.</li>
       </ul>
 
       <div class="callout callout--warn">
         <p class="c-title">정직한 한계 — 암호화는 DRM이 아닙니다</p>
         <p>솔직하게 말씀드립니다. 이 잠금이 해 주는 일은 딱 두 가지입니다.
-          (a) 책 원문이 공개 저장소나 검색에 <strong>그냥 굴러다니지 않게</strong> 막아 주는 것,
-          (b) 만든 사람이 필요할 때 <strong>원격에서 서비스를 멈출</strong> 수 있게 해 주는 것. 여기까지입니다.</p>
-        <p>작정하고 잠금을 풀어 되뿌리려는 사람까지 기술로 완벽히 막지는 못합니다. 그 선은 기술이 아니라 <strong>법(라이선스)</strong>이 지킵니다.
+          (a) 책 원문이 공개 저장소나 검색 결과에 <strong>그대로 노출되지 않게</strong> 막아 주는 것,
+          (b) 운영자가 필요할 때 <strong>원격에서 서비스를 멈출</strong> 수 있게 해 주는 것. 이 두 가지가 전부입니다.</p>
+        <p>의도적으로 잠금을 풀어 다시 배포하려는 사람까지 기술로 완벽히 막지는 못합니다. 그 선은 기술이 아니라 <strong>법(라이선스)</strong>이 지킵니다.
           책 콘텐츠 팩은 <strong>CC BY-NC-ND 4.0</strong>, 곧 비영리·변경금지 조건을 따릅니다. 이 한계를 숨기지 않고 먼저 밝혀 둡니다.</p>
       </div>
     </section>
 
     <!-- 섹션 6 -->
     <section id="s6">
-      <h2 class="sec"><span class="sec-num">6.</span>이렇게 써보세요</h2>
+      <h2 class="sec"><span class="sec-num">6.</span>이렇게 써 보세요</h2>
       <p class="sec-sub">아래는 활용 <strong>제안</strong>입니다. 정해진 사용법이 아니라, 시작점입니다.</p>
 
       <div class="usecase">
         <h4>독서모임 토론 준비</h4>
-        <p class="uc-for">모임 전, 사람들이 부딪칠 쟁점을 미리 뽑아 둘 때</p>
+        <p class="uc-for">모임 전, 의견이 갈릴 만한 쟁점을 미리 뽑아 둘 때</p>
         <div class="dialog">
-          <div class="turn you"><div class="who">당신</div><p>이 책으로 토론할 때 사람들이 가장 부딪칠 만한 쟁점 3~4개를 저자 입장에서 짚어주세요.</p></div>
+          <div class="turn you"><div class="who">당신</div><p>이 책으로 토론할 때 사람들이 가장 부딪칠 만한 쟁점 3~4개를 저자 입장에서 짚어 주세요.</p></div>
           <div class="turn ai"><div class="who">저자 (AI)</div><p>가장 뜨거운 지점은 "부르주아지를 혁명적이라 부른 것"의 진의다. 칭찬인가, 냉소인가. 관련 대목을 함께 보자. […] <span class="cite">(근거 대목 표시)</span></p></div>
         </div>
       </div>
@@ -631,17 +631,17 @@
         <h4>학교·교양 수업</h4>
         <p class="uc-for">학생이 사상가를 직접 "인터뷰"하는 활동으로</p>
         <div class="dialog">
-          <div class="turn you"><div class="who">학생</div><p>선생님(니체)께 인터뷰하겠습니다. "신은 죽었다"는 말로 사람들을 절망시키려던 건가요?</p></div>
+          <div class="turn you"><div class="who">학생</div><p>선생님(니체)을 인터뷰하겠습니다. "신은 죽었다"는 말로 사람들을 절망시키려던 건가요?</p></div>
           <div class="turn ai"><div class="who">차라투스트라 (AI)</div><p>절망시키려는 것이 아니다. 낡은 가치가 무너진 자리에서 스스로 가치를 세우라는 요구다. […] <span class="cite">(근거 대목 표시)</span></p></div>
         </div>
       </div>
 
       <div class="usecase">
         <h4>서평·리뷰 작성</h4>
-        <p class="uc-for">틀리면 곤란한 인용을, 원문 위치까지 정확히 찾을 때</p>
+        <p class="uc-for">틀리면 곤란한 인용의 원문 위치를 정확히 찾아야 할 때</p>
         <div class="dialog">
-          <div class="turn you"><div class="who">당신</div><p>"만국의 노동자여 단결하라" 앞뒤 문맥을 원문 위치와 함께 정확히 인용해주세요.</p></div>
-          <div class="turn ai"><div class="who">마르크스 (AI)</div><p>그 구절은 책을 닫는 마지막 문단에 있다. 앞 문장은 […] 함께 인용 위치를 표시한다. <span class="cite">(검색으로 대목 확인)</span></p></div>
+          <div class="turn you"><div class="who">당신</div><p>"만국의 노동자여 단결하라" 앞뒤 문맥을 원문 위치와 함께 정확히 인용해 주세요.</p></div>
+          <div class="turn ai"><div class="who">마르크스 (AI)</div><p>그 구절은 책을 닫는 마지막 문단에 있다. 앞뒤 문맥을 함께 보여 주고, 인용 위치도 표시하겠다. <span class="cite">(검색으로 대목 확인)</span></p></div>
         </div>
       </div>
 
@@ -649,14 +649,14 @@
         <h4>연구·논문</h4>
         <p class="uc-for">흩어진 구절을 모으고 개념이 어떻게 이어지는지 볼 때</p>
         <div class="dialog">
-          <div class="turn you"><div class="who">연구자</div><p>'위버멘쉬' 개념이 나오는 대목들을 모아, 서로 어떻게 연결되는지 개념 지도로 보여주세요.</p></div>
+          <div class="turn you"><div class="who">연구자</div><p>'위버멘쉬' 개념이 나오는 대목들을 모아, 서로 어떻게 연결되는지 개념 지도로 보여 주세요.</p></div>
           <div class="turn ai"><div class="who">차라투스트라 (AI)</div><p>이 개념은 여러 부에 걸쳐 나타난다. 등장 대목과 그 연결(개념 질의 결과)을 함께 정리한다. […]</p></div>
         </div>
       </div>
 
       <div class="usecase">
         <h4>글쓰기 파트너</h4>
-        <p class="uc-for">내 초고에 저자라면 뭐라 반박할지 들어 볼 때</p>
+        <p class="uc-for">내 초고를 두고 저자라면 어떻게 반박할지 들어 볼 때</p>
         <div class="dialog">
           <div class="turn you"><div class="who">당신</div><p>제 에세이 초고입니다. 당신(마르크스)이라면 이 주장에 어떤 반론을 하겠습니까?</p></div>
           <div class="turn ai"><div class="who">마르크스 (AI)</div><p>네 전제는 계급 관계를 지운다. 그 자리에서 다시 물어야 한다. 내 책의 이 대목과 견주어 보라. […]</p></div>
@@ -665,9 +665,9 @@
 
       <div class="usecase">
         <h4>독서 전 예열</h4>
-        <p class="uc-for">첫 장을 펴기 전, 저자 입으로 미리 소개받을 때</p>
+        <p class="uc-for">첫 장을 펴기 전, 저자의 목소리로 미리 소개받을 때</p>
         <div class="dialog">
-          <div class="turn you"><div class="who">당신</div><p>이 책을 처음 펴는 독자에게, 당신 입으로 3분짜리 소개를 해주세요.</p></div>
+          <div class="turn you"><div class="who">당신</div><p>이 책을 처음 펴는 독자에게, 당신 입으로 3분짜리 소개를 해 주세요.</p></div>
           <div class="turn ai"><div class="who">저자 (AI)</div><p>서두르지 말고 듣거라. 이 책이 무엇을 부수려 하고 무엇을 세우려 하는지부터 말하겠다. […]</p></div>
         </div>
       </div>
@@ -676,7 +676,7 @@
     <!-- 섹션 7 -->
     <section id="s7">
       <h2 class="sec"><span class="sec-num">7.</span>라이선스·중단 정책</h2>
-      <p class="sec-sub">엔진과 책 팩은 라이선스가 다릅니다. 서비스가 멈추면 무슨 일이 생기는지도 밝혀둡니다.</p>
+      <p class="sec-sub">엔진과 책 팩은 라이선스가 다릅니다. 서비스가 멈추면 무슨 일이 생기는지도 밝혀 둡니다.</p>
 
       <h3>두 갈래 라이선스</h3>
       <div class="table-wrap">
@@ -684,29 +684,29 @@
           <thead><tr><th>대상</th><th>라이선스</th><th>요약</th></tr></thead>
           <tbody>
             <tr><td>엔진 코드</td><td><strong>PolyForm Noncommercial 1.0.0</strong></td><td>비영리라면 자유롭게 쓰고 고치고 나눌 수 있습니다. 상업적으로 쓰려면 따로 협의가 필요합니다.</td></tr>
-            <tr><td>책 콘텐츠 팩</td><td><strong>CC BY-NC-ND 4.0</strong></td><td>개인적으로 쓰는 건 자유입니다. 대신 출처표시(BY)·비영리(NC)·변경금지(ND), 곧 다시 배포하거나 손대는 것은 금지입니다.</td></tr>
+            <tr><td>책 콘텐츠 팩</td><td><strong>CC BY-NC-ND 4.0</strong></td><td>개인적 이용은 자유입니다. 대신 출처표시(BY)·비영리(NC)·변경금지(ND) 조건이 붙어, 재배포하거나 수정하는 것은 금지됩니다.</td></tr>
           </tbody>
         </table>
       </div>
       <p>
-        내 AI에 팩을 <strong>착탈해 대화하는 것은 "이용"이지 "재배포"가 아니라서 허용</strong>됩니다.
-        반대로 팩 파일 자체를 남에게 다시 뿌리거나, 잠금을 푼 본문을 퍼뜨리거나 돈벌이에 쓰는 것은 금지입니다.
+        당신의 AI에 팩을 <strong>착탈해 대화하는 것은 "이용"이지 "재배포"가 아니라서 허용</strong>됩니다.
+        반대로 팩 파일 자체를 남에게 다시 배포하거나, 잠금을 푼 본문을 퍼뜨리거나 상업적으로 이용하는 것은 금지입니다.
       </p>
 
       <h3>원작과 번역의 권리</h3>
       <ul>
-        <li>원작(마르크스 1848, 니체 1883–85)은 저작권 보호기간이 끝난 <strong>공유저작물(Public Domain)</strong>입니다. 번역이 딛고 선 영어 저본(Samuel Moore 1888 / Thomas Common 역)도 마찬가지로 Public Domain이고요.</li>
+        <li>원작(마르크스 1848, 니체 1883–85)은 저작권 보호기간이 끝난 <strong>공유저작물(Public Domain)</strong>입니다. 번역의 바탕이 된 영어 저본(Samuel Moore 1888 / Thomas Common 역)도 마찬가지로 Public Domain입니다.</li>
         <li>다만 새로 옮긴 <strong>한국어 번역과 각주</strong>는 다릅니다. 저작권법 제5조가 말하는 <strong>2차적저작물</strong>이라, 글로벌민디(옮긴이 김민준)가 저작권을 가집니다. 위의 CC BY-NC-ND 4.0은 바로 이 번역과 각주, 페르소나, 개념 지도에 적용됩니다.</li>
       </ul>
 
       <h3>서비스가 중단되면</h3>
       <div class="callout callout--danger">
         <p class="c-title">중단 시 동작</p>
-        <p>만든 사람은 원격에서 특정 책 팩이나 서비스 전체를 멈출 수 있습니다(열쇠 배급을 끊는 방식입니다).</p>
-        <p>그러면 <strong>새 대화는 잠금이 안 풀려 시작할 수 없습니다.</strong> 다만 이미 받아 둔 열쇠(캐시)가 살아 있는 동안, 최대 7일까지는 하던 대화를 이어갈 수 있습니다. 킬스위치를 대놓고 켜 버린 경우엔 캐시가 남아 있어도 중단이 먼저입니다.</p>
+        <p>운영자는 원격에서 특정 책 팩이나 서비스 전체를 멈출 수 있습니다(열쇠 제공을 중단하는 방식입니다).</p>
+        <p>그러면 <strong>새 대화는 잠금이 풀리지 않아 시작할 수 없습니다.</strong> 다만 이미 받아 둔 열쇠(캐시)가 살아 있는 동안, 최대 7일까지는 하던 대화를 이어갈 수 있습니다. 킬스위치가 명시적으로 켜진 경우에는 캐시가 남아 있어도 중단 지시가 우선합니다.</p>
       </div>
       <p class="footnote">
-        궁금한 점·최신 안내: <a href="mailto:minjun8702@gmail.com">minjun8702@gmail.com</a> · 설치 방법이 인쇄된 책과 달라졌다면, 온라인 저장소 문서 쪽을 먼저 믿으세요.
+        궁금한 점·최신 안내: <a href="mailto:minjun8702@gmail.com">minjun8702@gmail.com</a> · 설치 방법이 인쇄된 책과 달라졌다면, 온라인 저장소 문서를 우선 기준으로 삼으세요.
       </p>
     </section>
 
