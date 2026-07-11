@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+
+# 복호 키·상태 파일은 이 레포에 두지 않는다 (별도 whoisyourai-keys 레포에서 배급).
+# 안전벨트: 실수로라도 키/상태 파일이 엔진 레포에 유입되는 것을 막는다.
+keys.json
+**/keys.json
+status.json

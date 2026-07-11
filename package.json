@@ -1,0 +1,24 @@
+{
+  "name": "whoisyourai-core",
+  "version": "0.1.0",
+  "description": "저자 클론 MCP 엔진 — 책 기반 인물 페르소나로 대화. 팩(카트리지)을 꽂아 작동.",
+  "type": "module",
+  "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+  "repository": { "type": "git", "url": "git+https://github.com/Global-mindee/whoisyourai-core.git" },
+  "homepage": "https://github.com/Global-mindee/whoisyourai-core#readme",
+  "bin": { "whoisyourai-core": "bin/cli.mjs" },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./install": "./src/install.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/roundtrip.test.mjs && node test/server.test.mjs",
+    "test:note": "테스트는 WHOISYOURAI_TEST_PACKS 환경변수(빌드된 팩 디렉터리)가 필요합니다. 미지정 시 각 테스트가 SKIP."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "files": ["src", "bin"]
+}
