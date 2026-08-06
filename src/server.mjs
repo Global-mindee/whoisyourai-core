@@ -16,6 +16,7 @@ const BLOCK_MESSAGES = {
   "no-key": "이 팩의 이용 키를 받지 못했습니다. 네트워크 연결 또는 최신 버전 여부를 확인하세요.",
   "stale-expired": "오프라인 캐시가 만료되었습니다(7일). 네트워크에 한 번 연결하면 다시 이용할 수 있습니다.",
   "service-down": "서비스 상태를 확인할 수 없습니다.",
+  "decrypt-failed": "이 팩을 열지 못했습니다(이용 키 불일치). 패키지를 최신 버전으로 업데이트한 뒤 다시 시도하고, 그래도 계속되면 배포 페이지의 최신 안내를 확인하세요.",
 };
 
 /** 차단 시 최소 서버 — list_status 하나만 노출 */
@@ -47,8 +48,13 @@ export async function buildServer(opts) {
   const status = await resolvePackStatus(statusUrl, packFile.manifest.pack_id);
   if (status.status !== "active") return buildBlockedServer(packFile.manifest, status);
 
-  // 복호 (메모리 전용)
-  const decrypted = decryptPack(packFile, status.pack.key);
+  // 복호 (메모리 전용) — 배급 키와 팩이 어긋나면(키 로테이션 미배포 등) 크래시 대신 안내 서버로 폴백
+  let decrypted;
+  try {
+    decrypted = decryptPack(packFile, status.pack.key);
+  } catch {
+    return buildBlockedServer(packFile.manifest, { status: "decrypt-failed", service: status.service });
+  }
   const search = new WhoisSearch(decrypted.chunks, decrypted.ontology);
 
   const state = {
