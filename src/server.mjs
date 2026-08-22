@@ -9,7 +9,7 @@ import { registerTools } from "./tools.mjs";
 import { registerPersona, personaInstructions, buildReminder } from "./persona.mjs";
 import { z } from "zod";
 
-export const ENGINE_VERSION = "0.1.0";
+export const ENGINE_VERSION = "0.2.0";
 
 const BLOCK_MESSAGES = {
   blocked: "이 팩은 현재 공급자에 의해 비활성화되었습니다(서비스 중단). 최신 안내는 배포 페이지를 확인하세요.",
