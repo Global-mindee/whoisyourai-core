@@ -1,6 +1,6 @@
 {
   "name": "whoisyourai-core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "저자 클론 MCP 엔진 — 책 기반 인물 페르소나로 대화. 팩(카트리지)을 꽂아 작동.",
   "type": "module",
   "license": "LicenseRef-PolyForm-Noncommercial-1.0.0",
